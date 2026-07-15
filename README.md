@@ -21,13 +21,12 @@
 
 ### 开源项目
 
-[![qq-bot](https://github-readme-stats.vercel.app/api/pin/?username=Minori-ty&repo=qq-bot)](https://github.com/Minori-ty/qq-bot)
-[![qq-bot](https://github-readme-stats.vercel.app/api/pin/?username=Minori-ty&repo=vue3-electron-serialport)](https://github.com/Minori-ty/vue3-electron-serialport)
+[![FakeCoding](https://github-readme-stats.vercel.app/api/pin/?username=chunyangnet&repo=fakecoding)](https://github.com/chunyangnet/fakecoding)
 <br><br><br>
 
 ### Github 活跃度
 
 [![](https://activity-graph.herokuapp.com/graph?username=chunyangnet&theme=dracula)](https://github.com/ashutosh00710/github-readme-activity-graph)
-![Minori-ty's github stats](https://github-readme-stats.vercel.app/api?username=chunyangnet&show_icons=true&theme=vue)
+![Github Stats](https://github-readme-stats.vercel.app/api?username=chunyangnet&show_icons=true&theme=vue)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chunyangnet)
