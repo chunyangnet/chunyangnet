@@ -4,12 +4,6 @@
 
 热爱编程、热爱技术。
 
-### **社交主页：**
-
- <img align="right" alt="GIF" src="./images/code.gif" width="430" height="100%" />
-
--   <a href="https://juejin.cn/user/2877844350319632/posts"><code><img height="20" width="50" src="./images/juejin.png"></code></a>：发表了 0 篇技术文章，0阅读
-
 ### **技术栈:**
 
 <a href="https://v3.cn.vuejs.org"><code><img height="20" src="./images/vue.png"></code></a>
