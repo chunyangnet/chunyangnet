@@ -1,3 +1,5 @@
+<img align="right" src="https://count.getloli.com/get/@:Minori-ty?theme=rule34">
+
 ## 编程爱好者—chunyang
 
 热爱编程、热爱技术。
